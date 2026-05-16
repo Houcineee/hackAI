@@ -1,0 +1,6 @@
+prefix,timestamp,posture,thermal
+0086_1_1,2018:06:30,Walking,"{'avg_temp': np.float32(0.49908343), 'max_temp': np.float32(1.0000001), 'variance': np.float32(0.20814556), 'bbox': [0, 0, 78, 78]}"
+0086_2_1,2018:07:01,Standing,"{'avg_temp': np.float32(0.5125994), 'max_temp': np.float32(1.0000001), 'variance': np.float32(0.21135235), 'bbox': [0, 0, 78, 78]}"
+0086_3_1,2018:07:02,Walking,"{'avg_temp': np.float32(0.5138083), 'max_temp': np.float32(1.0000001), 'variance': np.float32(0.21056229), 'bbox': [0, 0, 78, 76]}"
+0086_4_1,2018:07:03,Standing,"{'avg_temp': np.float32(0.6694677), 'max_temp': np.float32(1.0000001), 'variance': np.float32(0.18538682), 'bbox': [0, 6, 76, 78]}"
+0086_5_1,2018:07:05,Standing,"{'avg_temp': np.float32(0.5087136), 'max_temp': np.float32(1.0000001), 'variance': np.float32(0.21023059), 'bbox': [0, 0, 78, 78]}"

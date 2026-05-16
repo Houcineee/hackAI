@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+build/
+dist/
+
+# Project Specific
+.env
+dataset/
+
+# Dataset Junk
+.DS_Store
+__MACOSX/
+
+# IDEs
+.vscode/
+.idea/
