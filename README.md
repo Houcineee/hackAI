@@ -53,14 +53,16 @@ graph TD
 2. **Install Dependencies:**
    ```bash
    pip install pandas numpy opencv-python roboflow google-genai python-dotenv openpyxl
-   ```
+   
+```
 
 3. **Configure API Keys:**
    Copy the example environment file and add your keys:
    ```bash
    cp .env.example .env
    # Edit .env with your Roboflow and Gemini API keys
-   ```
+   
+```
 
 ## 🏃 Running the Pipeline
 
@@ -75,3 +77,11 @@ python3 run_farm_ai.py
 *   `src/analyzer.py`: Integrates Roboflow and Thermal logic.
 *   `src/gemini_detector.py`: Generates the expert diagnosis using Gemini 1.5.
 *   `run_farm_ai.py`: The master execution script.
+
+## 📚 Resources
+
+*   **Core Dataset:** [Multimodal Dairy Cow Dataset](https://dataverse.nl/file.xhtml?fileId=552213&version=2.0&toolType=PREVIEW)
+*   **Google Colab:** [Segmentation & Contouring Notebook](https://colab.research.google.com/drive/1_HtZkYLsniGOqYARVKUTIidG_gk0_8cz?usp=sharing)
+*   **Research & Reference Materials:**
+    *   [Death Loss PDF](resources/death_loss.pdf)
+    *   [High Performance Automated Detection of Sheep PDF](resources/high_performance_automated_detection_of_sheep.pdf)
